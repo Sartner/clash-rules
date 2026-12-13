@@ -1,0 +1,5 @@
+# NAME: 香港优先规则 (手动)
+
+---
+payload:
+  - DOMAIN,edge.relay.orca.dev
