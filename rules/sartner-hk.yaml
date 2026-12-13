@@ -3,3 +3,4 @@
 ---
 payload:
   - DOMAIN,edge.relay.orca.dev
+  - DOMAIN,relay.onorca.dev
