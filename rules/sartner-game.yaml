@@ -1,9 +1,10 @@
 # NAME: 游戏规则 (合并版)
 # DESCRIPTION: 包含Steam、PlayStation、Xbox、Nintendo、Epic、EA、Origin、Ubisoft、Blizzard、Riot等
-# UPDATED: 2026-12-27 23:21:24
-# MD5 (Payload): 8925d7d9c37294b484c3ab8614760b18
+# UPDATED: 2026-12-29 02:38:58
+# MD5 (Payload): 60076d9ed1ce7245e7fc67d147562489
 
 # SOURCES:
+#   - Steam: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Steam/Steam.yaml
 #   - PlayStation: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/PlayStation/PlayStation.yaml
 #   - Xbox: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Xbox/Xbox.yaml
 #   - Nintendo: https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Nintendo/Nintendo.yaml
@@ -16,14 +17,83 @@
 
 # STATS:
 #   Total Sources: 10
-#   Successful: 9
-#   Failed: 1
-#   Total Rules: 477
-#   Deduplicated: 473
+#   Successful: 10
+#   Failed: 0
+#   Total Rules: 546
+#   Deduplicated: 542
 #   Removed: 4
 
 ---
 payload:
+- DOMAIN-SUFFIX,cdn-ali.content.steamchina.com
+- DOMAIN-SUFFIX,cdn-qc.content.steamchina.com
+- DOMAIN-SUFFIX,cdn-ws.content.steamchina.com
+- DOMAIN-SUFFIX,csgo.wmsj.cn
+- DOMAIN-SUFFIX,dl.steam.clngaa.com
+- DOMAIN-SUFFIX,dl.steam.ksyna.com
+- DOMAIN-SUFFIX,dota2.com
+- DOMAIN-SUFFIX,dota2.wmsj.cn
+- DOMAIN-SUFFIX,edge.steam-dns.top.comcast.net
+- DOMAIN-SUFFIX,f3b7q2p3.ssl.hwcdn.net
+- DOMAIN-SUFFIX,fanatical.com
+- DOMAIN-SUFFIX,humblebundle.com
+- DOMAIN-SUFFIX,playartifact.com
+- DOMAIN-SUFFIX,s.team
+- DOMAIN-SUFFIX,st.dl.bscstorage.net
+- DOMAIN-SUFFIX,st.dl.eccdnx.com
+- DOMAIN-SUFFIX,st.dl.pinyuncloud.com
+- DOMAIN-SUFFIX,steam-api.com
+- DOMAIN-SUFFIX,steam-chat.com
+- DOMAIN-SUFFIX,steam.apac.qtlglb.com
+- DOMAIN-SUFFIX,steam.cdn.on.net
+- DOMAIN-SUFFIX,steam.cdn.orcon.net.nz
+- DOMAIN-SUFFIX,steam.cdn.slingshot.co.nz
+- DOMAIN-SUFFIX,steam.cdn.webra.ru
+- DOMAIN-SUFFIX,steam.eca.qtlglb.com
+- DOMAIN-SUFFIX,steam.naeu.qtlglb.com
+- DOMAIN-SUFFIX,steam.ru.qtlglb.com
+- DOMAIN-SUFFIX,steam.tv
+- DOMAIN-SUFFIX,steambroadcast.akamaized.net
+- DOMAIN-SUFFIX,steamcdn-a.akamaihd.net
+- DOMAIN-SUFFIX,steamcommunity-a.akamaihd.net
+- DOMAIN-SUFFIX,steamcommunity.com
+- DOMAIN-SUFFIX,steamconnecttest.com
+- DOMAIN-SUFFIX,steamcontent.tnkjmec.com
+- DOMAIN-SUFFIX,steamdeck.com
+- DOMAIN-SUFFIX,steamgames.com
+- DOMAIN-SUFFIX,steammobile.akamaized.net
+- DOMAIN-SUFFIX,steampipe-kr.akamaized.net
+- DOMAIN-SUFFIX,steampipe-partner.akamaized.net
+- DOMAIN-SUFFIX,steampipe.akamaized.net
+- DOMAIN-SUFFIX,steampowered.com
+- DOMAIN-SUFFIX,steampowered.com.8686c.com
+- DOMAIN-SUFFIX,steamstat.us
+- DOMAIN-SUFFIX,steamstatic.com
+- DOMAIN-SUFFIX,steamstatic.com.8686c.com
+- DOMAIN-SUFFIX,steamstore-a.akamaihd.net
+- DOMAIN-SUFFIX,steamunlocked.net
+- DOMAIN-SUFFIX,steamusercontent-a.akamaihd.net
+- DOMAIN-SUFFIX,steamuserimages-a.akamaihd.net
+- DOMAIN-SUFFIX,steamvideo-a.akamaihd.net
+- DOMAIN-SUFFIX,underlords.com
+- DOMAIN-SUFFIX,valve.net
+- DOMAIN-SUFFIX,valvesoftware.com
+- DOMAIN-SUFFIX,wmsjsteam.com
+- DOMAIN-KEYWORD,steambroadcast
+- DOMAIN-KEYWORD,steamstore
+- DOMAIN-KEYWORD,steamuserimages
+- IP-CIDR,103.10.124.0/23
+- IP-CIDR,103.28.54.0/24
+- IP-CIDR,146.66.152.0/24
+- IP-CIDR,146.66.155.0/24
+- IP-CIDR,155.133.224.0/19
+- IP-CIDR,162.254.192.0/21
+- IP-CIDR,185.25.180.0/22
+- IP-CIDR,192.69.96.0/22
+- IP-CIDR,205.196.6.0/24
+- IP-CIDR,208.64.200.0/22
+- IP-CIDR,208.78.164.0/22
+- IP-CIDR,45.121.184.0/24
 - DOMAIN-SUFFIX,playstation.com
 - DOMAIN-SUFFIX,playstation.net
 - DOMAIN-SUFFIX,playstationnetwork.com
